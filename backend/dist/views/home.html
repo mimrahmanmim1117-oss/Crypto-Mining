@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Backend Dashboard</title>
+  <link rel="stylesheet" href="/assets/styles.css">
+</head>
+<body>
+  <h1>Welcome to Backend Dashboard</h1>
+  <div id="dashboard">
+    <p>Total Users: <span id="totalUsers">0</span></p>
+    <p>Total Transactions: <span id="totalTransactions">0</span></p>
+  </div>
+
+  <script>
+    // Fetch dashboard data from backend API
+    fetch('/api/dashboard/home')
+      .then(res => res.json())
+      .then(data => {
+        document.getElementById('totalUsers').innerText = data.totalUsers;
+        document.getElementById('totalTransactions').innerText = data.totalTransactions;
+      })
+      .catch(err => console.error('Error fetching dashboard data:', err));
+  </script>
+</body>
+</html>

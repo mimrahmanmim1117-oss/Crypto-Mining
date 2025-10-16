@@ -1,0 +1,17 @@
+{
+  "compilerOptions": {
+    "jsx": "react-jsx",
+    "moduleResolution": "node",
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "strict": true,
+    "resolveJsonModule": true,
+    "outDir": "./dist",
+    "rootDir": "./src",
+      "target": "ES6",                        
+    "module": "commonjs",                                
+    "types": ["node", "express"] 
+  },
+  "include": ["src/**/*.ts"], 
+  "exclude": ["node_modules"] 
+}
